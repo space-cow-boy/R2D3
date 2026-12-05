@@ -15,7 +15,7 @@ For local play, serve this folder over HTTP (for example, run `npx serve .` from
 ## Deploy to Vercel
 
 1. Import the Git repository into Vercel.
-2. Set the project **Root Directory** to `cave-rocket`.
+2. Use the repository root as the project **Root Directory** (`.`).
 3. Use the **Other** framework preset, with no build command and `.` as the output directory.
 4. Deploy and open the resulting URL.
 
